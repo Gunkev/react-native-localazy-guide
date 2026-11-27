@@ -1,0 +1,71 @@
+{
+  "actions": {
+    "cancel": "إلغاء",
+    "delete": "حذف"
+  },
+  "categories": {
+    "personal": "شخصي",
+    "work": "العمل"
+  },
+  "composer": {
+    "addAccessibility": "إضافة مهمة",
+    "category": "الفئة",
+    "categoryAccessibility": "فئة المهمة الجديدة",
+    "heading": "ما المهمة التالية؟",
+    "inputAccessibility": "مهمة جديدة",
+    "placeholder": "أضف مهمة …"
+  },
+  "empty": {
+    "allCompleted": {
+      "description": "حان وقت الاستراحة.",
+      "title": "كل المهام مكتملة."
+    },
+    "noCompleted": {
+      "description": "تظهر مهامك المكتملة هنا.",
+      "title": "كل شيء يبدأ بخطوة."
+    },
+    "noTasks": {
+      "description": "أضف مهمتك الأولى.",
+      "title": "لا توجد مهام بعد."
+    }
+  },
+  "filters": {
+    "all": "الكل",
+    "completed": "مكتملة",
+    "open": "غير مكتملة"
+  },
+  "footer": "انشغال أقل. حضور أكبر في اللحظة.",
+  "greeting": "مرحبًا، {{name}}.",
+  "languageSettings": {
+    "accessibilityLabel": "تغيير لغة التطبيق",
+    "saveErrorMessage": "حاول مرة أخرى.",
+    "saveErrorTitle": "تعذّر حفظ اللغة",
+    "system": "استخدام لغة النظام",
+    "title": "اختيار اللغة"
+  },
+  "languages": {
+    "ar": "العربية",
+    "de": "الألمانية",
+    "fr": "الفرنسية",
+    "pl": "البولندية"
+  },
+  "subtitle": "مساحة لما يهم اليوم.",
+  "summary": {
+    "accessibilityLabel": "المهام المكتملة",
+    "label": "خطوة بخطوة"
+  },
+  "tagline": "يومك. على وتيرتك.",
+  "tasks": {
+    "deleteAccessibility": "حذف المهمة: {{title}}",
+    "deleteMessage": "ستُحذف «{{title}}».",
+    "deleteTitle": "حذف المهمة؟",
+    "heading": "مهامي",
+    "progress": "{{completed}} من {{total}} مكتملة",
+    "remaining_zero": "مهام غير مكتملة",
+    "remaining_one": "مهمة غير مكتملة",
+    "remaining_two": "مهمتان غير مكتملتان",
+    "remaining_few": "مهام غير مكتملة",
+    "remaining_many": "مهمة غير مكتملة",
+    "remaining_other": "مهمة غير مكتملة"
+  }
+}

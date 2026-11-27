@@ -1,0 +1,67 @@
+{
+    "greeting": "Hallo, {{name}}.",
+    "filters": {
+        "all": "Alle",
+        "open": "Offen",
+        "completed": "Erledigt"
+    },
+    "categories": {
+        "personal": "Persönlich",
+        "work": "Arbeit"
+    },
+    "tasks": {
+        "heading": "Meine Aufgaben",
+        "remaining_one": "Aufgabe offen",
+        "remaining_other": "Aufgaben offen",
+        "progress": "{{completed}} von {{total}} erledigt",
+        "deleteTitle": "Aufgabe löschen?",
+        "deleteMessage": "„{{title}}“ wird entfernt.",
+        "deleteAccessibility": "Aufgabe löschen: {{title}}"
+    },
+    "tagline": "DEIN TAG. DEIN TEMPO.",
+    "subtitle": "Platz für das, was heute zählt.",
+    "summary": {
+        "label": "Ein Schritt nach dem anderen",
+        "accessibilityLabel": "Erledigte Aufgaben"
+    },
+    "composer": {
+        "heading": "WAS STEHT ALS NÄCHSTES AN?",
+        "category": "Kategorie",
+        "categoryAccessibility": "Kategorie für die neue Aufgabe",
+        "inputAccessibility": "Neue Aufgabe",
+        "placeholder": "Eine Aufgabe hinzufügen …",
+        "addAccessibility": "Aufgabe hinzufügen"
+    },
+    "actions": {
+        "cancel": "Abbrechen",
+        "delete": "Löschen"
+    },
+    "empty": {
+        "noTasks": {
+            "title": "Noch keine Aufgaben.",
+            "description": "Füge deine erste Aufgabe hinzu."
+        },
+        "noCompleted": {
+            "title": "Alles beginnt mit einem Schritt.",
+            "description": "Deine erledigten Aufgaben erscheinen hier."
+        },
+        "allCompleted": {
+            "title": "Alles erledigt.",
+            "description": "Zeit zum Durchatmen."
+        }
+    },
+    "languageSettings": {
+        "title": "Sprache wählen",
+        "accessibilityLabel": "App-Sprache ändern",
+        "system": "Systemsprache verwenden",
+        "saveErrorTitle": "Sprache nicht gespeichert",
+        "saveErrorMessage": "Bitte versuche es erneut."
+    },
+    "languages": {
+        "de": "Deutsch",
+        "fr": "Französisch",
+        "pl": "Polnisch",
+        "ar": "Arabisch"
+    },
+    "footer": "Weniger im Kopf. Mehr im Moment."
+}

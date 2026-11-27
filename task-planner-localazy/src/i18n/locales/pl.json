@@ -1,0 +1,68 @@
+{
+  "actions": {
+    "cancel": "Anuluj",
+    "delete": "Usuń"
+  },
+  "categories": {
+    "personal": "Osobiste",
+    "work": "Praca"
+  },
+  "composer": {
+    "addAccessibility": "Dodaj zadanie",
+    "category": "Kategoria",
+    "categoryAccessibility": "Kategoria nowego zadania",
+    "heading": "CO DALEJ?",
+    "inputAccessibility": "Nowe zadanie",
+    "placeholder": "Dodaj zadanie …"
+  },
+  "empty": {
+    "allCompleted": {
+      "description": "Czas na chwilę wytchnienia.",
+      "title": "Wszystko ukończone."
+    },
+    "noCompleted": {
+      "description": "Tutaj pojawią się Twoje ukończone zadania.",
+      "title": "Wszystko zaczyna się od jednego kroku."
+    },
+    "noTasks": {
+      "description": "Dodaj swoje pierwsze zadanie.",
+      "title": "Nie masz jeszcze zadań."
+    }
+  },
+  "filters": {
+    "all": "Wszystkie",
+    "completed": "Ukończone",
+    "open": "Do zrobienia"
+  },
+  "footer": "Mniej myśli. Więcej bycia tu i teraz.",
+  "greeting": "Cześć, {{name}}.",
+  "languageSettings": {
+    "accessibilityLabel": "Zmień język aplikacji",
+    "saveErrorMessage": "Spróbuj ponownie.",
+    "saveErrorTitle": "Nie zapisano języka",
+    "system": "Użyj języka systemowego",
+    "title": "Wybierz język"
+  },
+  "languages": {
+    "ar": "Arabski",
+    "de": "Niemiecki",
+    "fr": "Francuski",
+    "pl": "Polski"
+  },
+  "subtitle": "Miejsce na to, co dziś ważne.",
+  "summary": {
+    "accessibilityLabel": "Ukończone zadania",
+    "label": "Krok po kroku"
+  },
+  "tagline": "TWÓJ DZIEŃ. TWOJE TEMPO.",
+  "tasks": {
+    "deleteAccessibility": "Usuń zadanie: {{title}}",
+    "deleteMessage": "„{{title}}” zostanie usunięte.",
+    "deleteTitle": "Usunąć zadanie?",
+    "heading": "Moje zadania",
+    "progress": "Ukończone: {{completed}} z {{total}}",
+    "remaining_one": "zadanie do zrobienia",
+    "remaining_few": "zadania do zrobienia",
+    "remaining_many": "zadań do zrobienia"
+  }
+}

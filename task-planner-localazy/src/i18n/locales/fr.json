@@ -1,0 +1,67 @@
+{
+  "actions": {
+    "cancel": "Annuler",
+    "delete": "Supprimer"
+  },
+  "categories": {
+    "personal": "Personnel",
+    "work": "Travail"
+  },
+  "composer": {
+    "addAccessibility": "Ajouter une tâche",
+    "category": "Catégorie",
+    "categoryAccessibility": "Catégorie de la nouvelle tâche",
+    "heading": "QU’Y A-T-IL À FAIRE ENSUITE ?",
+    "inputAccessibility": "Nouvelle tâche",
+    "placeholder": "Ajouter une tâche…"
+  },
+  "empty": {
+    "allCompleted": {
+      "description": "C’est le moment de souffler.",
+      "title": "Toutes les tâches sont terminées."
+    },
+    "noCompleted": {
+      "description": "Tes tâches terminées apparaîtront ici.",
+      "title": "Tout commence par un premier pas."
+    },
+    "noTasks": {
+      "description": "Ajoute ta première tâche.",
+      "title": "Pas encore de tâches."
+    }
+  },
+  "filters": {
+    "all": "Toutes",
+    "completed": "Terminées",
+    "open": "À faire"
+  },
+  "footer": "L’esprit plus léger. Plus dans l’instant présent.",
+  "greeting": "Bonjour, {{name}}.",
+  "languageSettings": {
+    "accessibilityLabel": "Changer la langue de l’appli",
+    "saveErrorMessage": "Réessaie, s’il te plaît.",
+    "saveErrorTitle": "Langue non enregistrée",
+    "system": "Utiliser la langue du système",
+    "title": "Choisir la langue"
+  },
+  "languages": {
+    "ar": "Arabe",
+    "de": "Allemand",
+    "fr": "Français",
+    "pl": "Polonais"
+  },
+  "subtitle": "De la place pour ce qui compte aujourd’hui.",
+  "summary": {
+    "accessibilityLabel": "Tâches terminées",
+    "label": "Un pas après l’autre"
+  },
+  "tagline": "TA JOURNÉE. TON RYTHME.",
+  "tasks": {
+    "deleteAccessibility": "Supprimer la tâche : {{title}}",
+    "deleteMessage": "« {{title}} » sera supprimée.",
+    "deleteTitle": "Supprimer la tâche ?",
+    "heading": "Mes tâches",
+    "progress": "{{completed}} sur {{total}} terminées",
+    "remaining_one": "tâche à faire",
+    "remaining_other": "tâches à faire"
+  }
+}

@@ -1,0 +1,13 @@
+{
+    "upload": {
+        "type": "json",
+        "features": [
+            "plural_postfix_us",
+            "filter_untranslated"
+        ],
+        "files": "src/i18n/locales/de.json"
+    },
+    "download": {
+        "files": "src/i18n/locales/${lang}.json"
+    }
+}
